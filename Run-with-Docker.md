@@ -16,4 +16,4 @@ docker-compose -v
 docker-compose up --build
 ```
 
-==> Access http://localhost:9091/swagger-ui/index.html to see Api document [see more]()
+==> Access http://localhost:9091/swagger-ui/index.html to see Api document, read more [Usage wiki](https://github.com/K1ethoang/BE_Learn-Vocabulary_KDP/wiki/Usage)
