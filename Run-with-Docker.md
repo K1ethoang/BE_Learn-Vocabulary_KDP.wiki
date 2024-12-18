@@ -1,0 +1,19 @@
+### 1. Checking version after install
+```docker
+ docker -v
+```
+> Example output: Docker version 27.3.1, build ce12230
+
+```docker
+docker-compose -v
+```
+> Example output: Docker Compose version v2.29.7-desktop.1
+
+### 2. Build and run docker image
+- **_NOTE_**: Open terminal and go to project folder
+
+```docker
+docker-compose up --build
+```
+
+==> Access http://localhost:9091/swagger-ui/index.html to see Api document [see more]()
