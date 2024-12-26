@@ -9,6 +9,12 @@ docker-compose -v
 ```
 > Example output: Docker Compose version v2.29.7-desktop.1
 
+### 3. Run Maildev (Optional: if you want to test send mail)
+
+```docker
+docker run -d --name maildev --network kdp-network -p 1080:1080 maildev/maildev
+```
+
 ### 2. Build and run docker image
 - **_NOTE_**: Open terminal and go to project folder
 
