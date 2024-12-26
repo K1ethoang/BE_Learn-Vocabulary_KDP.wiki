@@ -12,7 +12,7 @@ docker-compose -v
 ### 3. Run Maildev (Optional: if you want to test send mail)
 
 ```docker
-docker run --name maildev -p 1080:1080 -p 1025:1025 maildev/maildev
+docker run -d --name maildev --network kdp-network -p 1080:1080 -p 1025:1025 maildev/maildev
 ```
 
 ### 2. Build and run docker image
