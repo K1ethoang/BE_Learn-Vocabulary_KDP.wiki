@@ -17,7 +17,7 @@ docker run --name kdp-mysql-container -d -e MYSQL_ROOT_PASSWORD=123456 -e MYSQL_
 
 > - Command: Run Maildev (Optional: if you want to test send mail)
 ```docker
-docker run -d --name maildev -p 1080:1080 maildev/maildev
+docker run -d --name maildev -p 1080:1080 -p 1025:1025 maildev/maildev
 ```
 
 ### 2. Run application
