@@ -15,6 +15,11 @@ docker image pull mysql:8.3.0
 docker run --name kdp-mysql-container -d -e MYSQL_ROOT_PASSWORD=123456 -e MYSQL_DATABASE=Vocabulary_KDP -p 6603:3306 mysql:8.3.0
 ```
 
+> - Command: Run Maildev (Optional: if you want to test send mail)
+```docker
+docker run -d --name maildev --network kdp-network -p 1080:1080 maildev/maildev
+```
+
 ### 2. Run application
 - Run project in your IDE or run with CLI with `./mvnw spring-boot:run`
 
